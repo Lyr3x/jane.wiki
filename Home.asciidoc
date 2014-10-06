@@ -1,2 +1,2 @@
 = Welcome to the Jane wiki!
-
+https://github.com/Lyr3x/Jane/wiki/How-to-add-a-function[How to add a function]
