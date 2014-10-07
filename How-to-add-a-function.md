@@ -8,6 +8,12 @@ What we need to do is:
 - create a new task in tasker
 
 ### create a new lirc remote
+For the first record, create the file `~/led.conf`. <br/>
+To list the available keys execute: `$ irrecord -list namespace`. <br/>
+Now you need to to read the IR codes. Follow the instrcution in your terminal. <br/>
+`$ sudo irrecord -d /dev/lirc0 ~/led.conf` <br/>
+When the process is done, copy the content of the `~/led.conf` to the `/etc/lirc/lircd.conf`. <br/>
+To change the name of the control, change the `name` variable at the top of the file.
 ### add a function to the remote
 ### add the function to jane
 example:
