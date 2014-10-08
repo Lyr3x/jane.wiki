@@ -1,5 +1,4 @@
 # Requirements
-***
 ## Hardware components
 To build your own Jane you need the following hardware components.<br/>
 This requirements list is for a single IR-Emitter setup:
