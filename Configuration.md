@@ -1,0 +1,48 @@
+# Configuration
+<hr>
+To receive the codes from your remote control and send the codes via the IR-Emitter you need to configurate LIRC and setup the GPIO config.
+
+## LIRC
+We need to configure the in- and output GPIO pin in the `/etc/modules` file.
+```
+$ sudo vim /etc/modules
+```
+and add the following lines:
+```
+lircv_dev
+lirc_rpi gpio_in_pin=22 gpio_out_pin=23
+```
+Now you have to change some lirc sepcific configuration files
+```
+$ cd /etc/lirc
+$ sudo vim hardware.conf
+```
+You can copy/paste the hardware.conf:
+```
+# Please make this file available to others
+# /etc/lirc/hardware.conf
+#
+# Arguments which will be used when launching lircd
+LIRCD_ARGS="--listen"
+ 
+#Don't start lircmd even if there seems to be a good config file
+#START_LIRCMD=false
+ 
+#Don't start irexec, even if a good config file seems to exist.
+#START_IREXEC=false
+ 
+#Try to load appropriate kernel modules
+LOAD_MODULES=true
+ 
+# Run "lircd --driver=help" for a list of supported drivers.
+DRIVER="default"
+# usually /dev/lirc0 is the correct setting for systems using udev
+DEVICE="/dev/lirc0"
+MODULES="lirc_rpi"
+ 
+# Default configuration files for your hardware if any
+LIRCD_CONF=""
+LIRCMD_CONF=""
+```
+Restart the lirc daemon to ensure that the config is reloaded.
+`$ sudo /etc/init.d/lirc restart`
