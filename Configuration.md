@@ -4,21 +4,21 @@ To receive the codes from your remote control and send the codes via the IR-Emit
 
 ## LIRC
 We need to configure the in- and output GPIO pin in the `/etc/modules` file.
-```
+```bash
 $ sudo vim /etc/modules
 ```
 and add the following lines:
-```
+```conf
 lircv_dev
 lirc_rpi gpio_in_pin=22 gpio_out_pin=23
 ```
 Now you have to change some lirc sepcific configuration files
-```
+```conf
 $ cd /etc/lirc
 $ sudo vim hardware.conf
 ```
 You can copy/paste the hardware.conf:
-```
+```bash
 # Please make this file available to others
 # /etc/lirc/hardware.conf
 #
@@ -45,4 +45,6 @@ LIRCD_CONF=""
 LIRCMD_CONF=""
 ```
 Restart the lirc daemon to ensure that the config is reloaded.
-`$ sudo /etc/init.d/lirc restart`
+```bash
+$ sudo /etc/init.d/lirc restart
+```
