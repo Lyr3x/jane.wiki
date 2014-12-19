@@ -22,8 +22,8 @@ $ curl -O https://raw.github.com/net-ssh/net-ssh/master/gem-public_cert.pem
 $ gem cert --add gem-public_cert.pem 
 $ gem install net-ssh
 ```
-For the SunSet Addon you need the following Gem's:
-3. Rufus-scheduler
-`$ gem install rufus-scheduler`
-4. Sun-Times
+For the SunSet Addon you need the following Gem's: <br/>
+3. Rufus-scheduler</br>
+`$ gem install rufus-scheduler`<br/>
+4. Sun-Times<br/>
 `$ gem install sun-times`
