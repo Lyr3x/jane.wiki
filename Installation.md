@@ -11,10 +11,12 @@ $ sudo apt-get upgrade
 3. Install Ruby via RVM or via the standard debian repository <br/>
 ```$ sudo apt-get install ruby```
 ## Jane
-Next you need to clone the Jane Repository:
-```$ git clone https://github.com/Lyr3x/Jane.git ```
-enter the directory and use bundler to install the dependencies
-```$ cd Jane ```
-```$ bundle install ```
-You can verify that you have all gems installed and run Jane with the following
+Next you need to clone the Jane Repository: <br/>
+```$ git clone https://github.com/Lyr3x/Jane.git ``` <br/>
+enter the directory and use bundler to install the dependencies <br/>
+```
+$ cd Jane
+$ bundle install
+```
+You can verify that you have all gems installed and run Jane with the following <br/>
 ```$ bundle exec ruby jane.rb```
