@@ -3,7 +3,7 @@
 To build your own Jane you need the following hardware components.<br/>
 This requirements list is for a single IR-Emitter setup:
 
-- Raspberry Pi (Rev A/B/B+)
+- Raspberry Pi (Rev A/B/B+) - **Raspberry Pi 2 is not tested yet, but should work**
 - eurocard and/or plugboard
 - 1x IR-Emitter - TSAL 6200
 - 1x IR-Receiver - TSOP4838
@@ -20,4 +20,4 @@ The Jane brain is not a single program. Its a combination of own scripts and thi
 The following packages are required:
 
 - LIRC
-- Ruby + rubygems
+- Ruby >= 2.1.x + rubygems (using bundler)
