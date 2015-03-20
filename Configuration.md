@@ -12,6 +12,15 @@ and add the following lines:
 lircv_dev
 lirc_rpi gpio_in_pin=22 gpio_out_pin=23
 ```
+## With Kernel >= 3.18
+
+- Add the following line into /boot/config.txt:
+
+```
+dtoverlay=lirc-rpi,gpio_in_pin=22,gpio_out_pin=23
+```
+After this reboot the Pi
+
 Now you have to change some lirc sepcific configuration files
 ```conf
 $ cd /etc/lirc
