@@ -10,6 +10,7 @@ $ sudo apt-get upgrade
 ```$ sudo apt-get install lirc``` <br/>
 3. Install Ruby via RVM or via the standard debian repository <br/>
 ```$ sudo apt-get install ruby```
+
 ## Jane
 Next you need to clone the Jane Repository: <br/>
 ```$ git clone https://github.com/Lyr3x/Jane.git ``` <br/>
