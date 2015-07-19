@@ -57,3 +57,66 @@ Restart the lirc daemon to ensure that the config is reloaded.
 ```bash
 $ sudo /etc/init.d/lirc restart
 ```
+
+## Jane configuration
+To add Functions to Jane you just need to Buttons via the Webinterface. Press "Add Button".
+1. Button Label: Enter the button name 
+2. Button Icon: Choose a Icon for the Button
+3. Button Color: Choose a Button Color
+4. Device: Enter a device name, e.g. sockets
+5. Action: Enter a action name, e.g. ledon
+
+Now you need to configure the commands:
+6. Enter the addon name, e.g. radio
+7. Enter the sleeptime after the command execution
+8. Enter the parameters Key and Value, e.g. led and off
+
+Now you added the first Button.
+
+## Radio configuration
+This is a example configuration for a socket "lamp" with the Systemcode: 11111A and a socket "led" wit the Systemcode: 11111B
+```
+[
+  { "systemcode": 11111,
+    "devices": {
+      "lamp": "a",
+      "led": "b"
+    }
+  }
+]
+``` 
+
+## Ping (for homecheck) configuration
+This is a example configuration for the ping addon:
+```
+{
+  "hosts":["192.168.1.1", "192.168.1.1", "192.168.2.1"],
+  "ping_count" : "2"
+}
+```
+
+## SSH configuraton
+First you need to setup your ssh keys. You need to generate a key on Jane and paste your public key to the second computer in `~/.ssh/authorized_keys/
+After that your just need to configure the ip address and the username like this:
+```
+{
+  "host" : "192.168.2.22",
+  "username" : "admin"
+}
+```
+
+## Sunset addon
+If you want to use the sunset addon you need to set up you cityID from openweathermap.org and your device + action:
+```
+{
+  // Get cityID from openweathermap.org
+  "cityID" : 2946447,
+  "lights" : [
+          {
+            "device" : "sockets",
+            "action" : "ledon"
+          }
+  ]
+}
+```
+
