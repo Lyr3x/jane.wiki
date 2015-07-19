@@ -21,3 +21,5 @@ $ bundle install
 ```
 You can verify that you have all gems installed and run Jane with the following <br/>
 ```$ bundle exec ruby jane.rb```
+
+Now you need to [configure](https://github.com/Lyr3x/Jane/wiki/Configuration) Jane
