@@ -57,6 +57,13 @@ Restart the lirc daemon to ensure that the config is reloaded.
 ```bash
 $ sudo /etc/init.d/lirc restart
 ```
+## Add a irc remote
+For the first record, create the file ~/led.conf. 
+To list the available keys execute: $ irrecord -list namespace. 
+Now you need to to read the IR codes. Follow the instrcution in your terminal. 
+$ sudo irrecord -d /dev/lirc0 ~/led.conf 
+When the process is done, copy the content of the ~/led.conf to the /etc/lirc/lircd.conf. 
+To change the name of the control, change the name variable at the top of the file.
 
 ## Jane configuration
 To add Functions to Jane you just need to Buttons via the Webinterface. Press "Add Button".
