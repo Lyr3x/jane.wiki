@@ -3,3 +3,55 @@
 The wiki ist under development at the moment. You find all information to setup Jane, but some details are wrong or not complete yet.
 
 If you need help, feel free to open a issue, it will commented soon.
+
+Here is the official structure of Jane:
+
+```
+.
+├── Gemfile
+├── Gemfile.lock
+├── LICENSE
+├── README.md
+├── Rakefile
+├── addons
+│   ├── lirc.rb
+│   ├── ping.rb
+│   ├── printer.rb
+│   ├── radio.rb
+│   ├── ssh.rb
+│   ├── sunset.rb
+│   └── tvpower.rb
+├── config
+│   ├── config.json.example
+│   ├── ping.json.example
+│   ├── radio.json.example
+│   ├── schedule.rb
+│   ├── ssh.json.example
+│   └── sunset.json.example
+├── jane.rb
+├── lib
+│   ├── commander.rb
+│   ├── jane.rb
+│   └── radiosend
+├── public
+│   ├── css
+│   │   ├── bootstrap.css
+│   │   └── custom.css
+│   ├── favicon-152.png
+│   ├── favicon.ico
+│   ├── fonts
+│   │   ├── glyphicons-halflings-regular.eot
+│   │   ├── glyphicons-halflings-regular.svg
+│   │   ├── glyphicons-halflings-regular.ttf
+│   │   └── glyphicons-halflings-regular.woff
+│   └── js
+│       ├── bootstrap.js
+│       ├── bootstrap.min.js
+│       ├── button.js
+│       └── jane.js
+└── views
+    ├── button_delete.erb
+    ├── button_error.erb
+    ├── button_new.erb
+    └── index.erb
+```
