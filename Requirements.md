@@ -21,3 +21,4 @@ The following packages are required:
 
 - LIRC
 - Ruby >= 2.1.x + rubygems (using bundler)
+- wiringPi
