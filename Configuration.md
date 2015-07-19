@@ -66,17 +66,19 @@ When the process is done, copy the content of the `~/led.conf` to the `/etc/lirc
 To change the name of the control, change the `name` variable at the top of the file.
 
 ## Jane configuration
-To add Functions to Jane you just need to Buttons via the Webinterface. Press "Add Button".
-1. Button Label: Enter the button name 
-2. Button Icon: Choose a Icon for the Button
-3. Button Color: Choose a Button Color
-4. Device: Enter a device name, e.g. sockets
-5. Action: Enter a action name, e.g. ledon
+**If you change configuration files you need to rename the files from config.cfg.example to config.cfg**
 
-Now you need to configure the commands:
-6. Enter the addon name, e.g. radio
-7. Enter the sleeptime after the command execution
-8. Enter the parameters Key and Value, e.g. led and off
+To add Functions to Jane you just need to Buttons via the Webinterface. Press "Add Button".<br>
+1. Button Label: Enter the button name <br>
+2. Button Icon: Choose a Icon for the Button <br>
+3. Button Color: Choose a Button Color <br>
+4. Device: Enter a device name, e.g. sockets <br>
+5. Action: Enter a action name, e.g. ledon <br>
+
+Now you need to configure the commands: <br>
+6. Enter the addon name, e.g. radio <br>
+7. Enter the sleeptime after the command execution <br>
+8. Enter the parameters Key and Value, e.g. led and off <br>
 
 Now you added the first Button.
 
