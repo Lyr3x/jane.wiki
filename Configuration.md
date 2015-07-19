@@ -12,7 +12,7 @@ and add the following lines:
 lircv_dev
 lirc_rpi gpio_in_pin=22 gpio_out_pin=23
 ```
-## With Kernel >= 3.18
+### With Kernel >= 3.18
 
 - Add the following line into /boot/config.txt:
 
@@ -57,13 +57,13 @@ Restart the lirc daemon to ensure that the config is reloaded.
 ```bash
 $ sudo /etc/init.d/lirc restart
 ```
-## Add a irc remote
-For the first record, create the file ~/led.conf. 
-To list the available keys execute: $ irrecord -list namespace. 
-Now you need to to read the IR codes. Follow the instrcution in your terminal. 
-$ sudo irrecord -d /dev/lirc0 ~/led.conf 
-When the process is done, copy the content of the ~/led.conf to the /etc/lirc/lircd.conf. 
-To change the name of the control, change the name variable at the top of the file.
+### create a new lirc remote
+For the first record, create the file `~/led.conf`. <br/>
+To list the available keys execute: `$ irrecord -list namespace`. <br/>
+Now you need to to read the IR codes. Follow the instrcution in your terminal. <br/>
+`$ sudo irrecord -d /dev/lirc0 ~/led.conf` <br/>
+When the process is done, copy the content of the `~/led.conf` to the `/etc/lirc/lircd.conf`. <br/>
+To change the name of the control, change the `name` variable at the top of the file.
 
 ## Jane configuration
 To add Functions to Jane you just need to Buttons via the Webinterface. Press "Add Button".
