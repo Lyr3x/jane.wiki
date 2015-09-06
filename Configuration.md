@@ -83,6 +83,10 @@ Now you need to configure the commands: <br>
 Now you added the first Button.
 
 ## Radio configuration
+You need to add the following line to your crontab via `crontab -e`
+```
+@reboot gpio export 17 out
+```
 This is a example configuration for a socket "lamp" with the Systemcode: 11111A and a socket "led" wit the Systemcode: 11111B
 ```
 [
