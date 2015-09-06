@@ -13,10 +13,10 @@ $ sudo apt-get upgrade
 
 ## Jane
 Next you need to clone the Jane Repository: <br/>
-```$ git clone https://github.com/Lyr3x/Jane.git ``` <br/>
+```$ git clone https://github.com/Lyr3x/jane.git ``` <br/>
 enter the directory and use bundler to install the dependencies <br/>
 ```
-$ cd Jane
+$ cd jane
 $ bundle install
 ```
 You can verify that you have all gems installed and run Jane with the following <br/>
