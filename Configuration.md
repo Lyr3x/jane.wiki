@@ -105,7 +105,7 @@ This is a example configuration for the ping addon:
 ```
 
 ## SSH configuraton
-First you need to setup your ssh keys. You need to generate a key on Jane and paste your public key to the second computer in `~/.ssh/authorized_keys/
+First you need to setup your ssh keys. You need to generate a key on Jane and paste your public key to the second computer in `~/.ssh/authorized_keys/`
 After that your just need to configure the ip address and the username like this:
 ```
 {
