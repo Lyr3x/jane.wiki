@@ -12,6 +12,8 @@ $ sudo apt-get upgrade
 ```$ sudo apt-get install ruby```
 
 ## Jane
+### Circuit
+![circuit](http://kai.bepperling.info/circuit_Steckplatine.png)
 Next you need to clone the Jane Repository: <br/>
 ```$ git clone https://github.com/Lyr3x/jane.git ``` <br/>
 enter the directory and use bundler to install the dependencies <br/>
