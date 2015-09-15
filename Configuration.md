@@ -133,3 +133,11 @@ If you want to use the sunset addon you need to set up you cityID from openweath
 }
 ```
 
+## Nav Bar
+You need to setup a config file for the nav bar. Rename `config/navbar.json.example` to `config/navbar.json`.
+By default there are two links setup to give you an idea how it works. If you don't want any links in there just remove the link objects. After removing them your file should look like this:
+```
+[
+
+]
+```
