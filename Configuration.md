@@ -2,6 +2,11 @@
 <hr>
 To receive the codes from your remote control and send the codes via the IR-Emitter you need to configurate LIRC and setup the GPIO config.
 
+## Nginx
+We need to setup nginx to serve jane. Open the `nginx.conf.example` with an editor of your choice.
+Replace the `[/path/to/jane]` part in lines 43, 44 and 52 with the path to your jane installation.
+Now we just need to move the file to the right place by running: `sudo mv nginx.conf.example /etc/nginx/nginx.conf`
+
 ## LIRC
 We need to configure the in- and output GPIO pin in the `/etc/modules` file.
 ```bash
