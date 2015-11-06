@@ -69,7 +69,9 @@ To list the available keys execute: `$ irrecord -list namespace`. <br/>
 Now you need to to read the IR codes. Follow the instrcution in your terminal. <br/>
 `$ sudo irrecord -d /dev/lirc0 ~/led.conf` <br/>
 When the process is done, append the content of the `~/led.conf` to the `/etc/lirc/lircd.conf`. <br/>
-To change the name of the control, change the `name` variable at the top of the file.
+To change the name of the control, change the `name` variable at the top of the file. <br/>
+After you did the steps above, you need to restart lirc `$ sudo service lirc restart`. <br/>
+Now you can try to send a lirc command with: `$ irsend SEND_ONCE <name> <KEY>`, e.g.: `$ irsend SEND_ONCE tv KEY_POWER`
 
 ## Jane configuration
 **If you change configuration files you need to rename the files from config.cfg.example to config.cfg**
